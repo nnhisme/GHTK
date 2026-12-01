@@ -7,6 +7,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ghtk.Api", "Ghtk.Api\Ghtk.A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ghtk.Authorization", "Ghtk.Authorization\Ghtk.Authorization.csproj", "{523CD054-25A2-4BEB-9A9D-8DDECC4B45EF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientAuthentication", "ClientAuthentication\ClientAuthentication.csproj", "{7DF389B6-409B-4CA8-A80B-6E1A98234468}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientAuthentication.Api", "ClientAuthentication.Api\ClientAuthentication.Api.csproj", "{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +28,13 @@ Global
 		{523CD054-25A2-4BEB-9A9D-8DDECC4B45EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{523CD054-25A2-4BEB-9A9D-8DDECC4B45EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{523CD054-25A2-4BEB-9A9D-8DDECC4B45EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DF389B6-409B-4CA8-A80B-6E1A98234468}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DF389B6-409B-4CA8-A80B-6E1A98234468}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DF389B6-409B-4CA8-A80B-6E1A98234468}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DF389B6-409B-4CA8-A80B-6E1A98234468}.Release|Any CPU.Build.0 = Release|Any CPU
+		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

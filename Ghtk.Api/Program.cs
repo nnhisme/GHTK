@@ -1,6 +1,10 @@
+using ClientAuthentication;
+using Ghtk.Api.AuthenticationHandler;
 using Ghtk.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
+
+IClientSourceAuthenticationHandler clientSourceAuthenticationHandler = new RemoteAuthenticationHandler(builder.Configuration["RemoteAuthenticationServiceUrl"] ?? throw new InvalidOperationException("RemoteAuthenticationServiceUrl is not configured."));
 
 builder.Services.AddControllers();
 
@@ -15,10 +19,7 @@ builder.Services.AddAuthentication(options =>
 {
     options.ClientValidator = (clientSource, token, principal) =>
     {
-        // Implement your validation logic here
-        // For example, you can check if the client source is in a list of allowed sources
-        var allowedSources = new List<string> { "source1", "source2" };
-        return allowedSources.Contains(clientSource ?? string.Empty);
+        return clientSourceAuthenticationHandler.Validate(clientSource);
     };
     options.SecretKey = builder.Configuration["IssuerSigninKey"] ?? string.Empty;
 });

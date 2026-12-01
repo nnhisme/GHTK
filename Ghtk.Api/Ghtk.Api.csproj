@@ -13,6 +13,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Ghtk.Authorization\Ghtk.Authorization.csproj" />
+    <ProjectReference Include="..\ClientAuthentication\ClientAuthentication.csproj" />
   </ItemGroup>
 
 </Project>
