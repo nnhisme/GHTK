@@ -56,7 +56,7 @@ namespace Ghtk.Api.Models
         public int Insurance { get; set; }
 
         [JsonPropertyName("value")]
-        public int Value { get; set; }
+        public long Value { get; set; }
 
         [JsonPropertyName("weight")]
         public int Weight { get; set; }

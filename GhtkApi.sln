@@ -11,6 +11,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientAuthentication", "Cli
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientAuthentication.Api", "ClientAuthentication.Api\ClientAuthentication.Api.csproj", "{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ghtk.Repository.Abstractions", "Ghtk.Repository.Abstractions\Ghtk.Repository.Abstractions.csproj", "{21A7BEBC-55B7-4358-B6D0-3BCDABA7F640}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ghtk.Repository.MongoDb", "Ghtk.Repository.MongoDb\Ghtk.Repository.MongoDb.csproj", "{D7C635C4-910E-4044-80D0-19A7EF66AD63}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +40,13 @@ Global
 		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{566DB82F-DD73-45E0-BB4D-AC54FE4EA499}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21A7BEBC-55B7-4358-B6D0-3BCDABA7F640}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21A7BEBC-55B7-4358-B6D0-3BCDABA7F640}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21A7BEBC-55B7-4358-B6D0-3BCDABA7F640}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21A7BEBC-55B7-4358-B6D0-3BCDABA7F640}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7C635C4-910E-4044-80D0-19A7EF66AD63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7C635C4-910E-4044-80D0-19A7EF66AD63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7C635C4-910E-4044-80D0-19A7EF66AD63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7C635C4-910E-4044-80D0-19A7EF66AD63}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -1,6 +1,9 @@
 using ClientAuthentication;
 using Ghtk.Api.AuthenticationHandler;
+using Ghtk.Api.Bootstraping;
 using Ghtk.Authorization;
+using Ghtk.Repository.Abstractions;
+using Ghtk.Repository.MongoDb;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -23,6 +26,9 @@ builder.Services.AddAuthentication(options =>
     };
     options.SecretKey = builder.Configuration["IssuerSigninKey"] ?? string.Empty;
 });
+
+builder.Services.AddMongoDbClient();
+builder.Services.AddScoped<IOrderRepository, MongoDbOrderRepository>();
 
 var app = builder.Build();
 

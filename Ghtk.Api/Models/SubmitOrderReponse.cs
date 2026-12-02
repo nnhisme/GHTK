@@ -26,7 +26,7 @@ namespace Ghtk.Api.Models
         public double InsuranceFee { get; set; }
 
         [JsonPropertyName("tracking_id")]
-        public long TrackingId { get; set; }
+        public string TrackingId { get; set; } = string.Empty;
 
         [JsonPropertyName("estimated_pick_time")]
         public string EstimatedPickTime { get; set; } = string.Empty;
